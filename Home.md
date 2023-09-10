@@ -99,9 +99,3 @@ Bien évidemment cette fonction devra utiliser `CYPHER` et la librairie `neo4j` 
 Pour créer cette fonction, il faudra utiliser l'algorithme de Djikstra vu précédemment. On pourra créer deux nœuds éphémères pour représenter les points de départ et d'arrivée et des relations éphémères qui pourront être supprimées à chaque nouvelle itération.
 
 Le rendu attendu est un script Python qui couvre ces demandes.
-
-### d. L'Évaluation
-
-Les attendus pour ce projet sont donc la remise de ces trois fichiers. Ces fichiers devront être en mesure de fonctionner avec le container Docker utilisé dans le cours. Pour les deux premiers fichiers, les commandes proposées doivent être en mesure de fonctionner si elles sont tapées dans la console. Pour le dernier fichier, il faudra que seule la partie gestion des arguments soit codée avec Python : tout le reste doit être fait avec CYPHER.
-
-Bon courage !
