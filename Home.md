@@ -1,4 +1,3 @@
-![](https://i3.wp.com/assets-datascientest.s3-eu-west-1.amazonaws.com/de/logo_datascientest.png)
 
 * * *
 
